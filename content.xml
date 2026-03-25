@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202603251008447SYCQQ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260325100844Q6VWIO</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>PRODUCTO FINAL</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>SdA: &quot;La Reforma y el Renacimiento plasmado en un diario&quot; </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Ángelo Mesa </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Producto Final (Competencia Digital B2) </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1774424782968</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1774424847480-wuri3omtf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774424847480-wuri3omtf</odePageId>
+      <odeBlockId>block-1774424862940-h2x3uooed</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774424847480-wuri3omtf</odePageId>
+          <odeBlockId>block-1774424862940-h2x3uooed</odeBlockId>
+          <odeIdeviceId>idevice-1774424862936-co3hshpn4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 8.44.51.png" width="1346" height="970" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774424862936-co3hshpn4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 8.44.51.png\" width=\"1346\" height=\"970\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774424925720-2tpbh5lsm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS PERSONALES Y GARANTÍAS DE DERECHOS DIGITALES</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS PERSONALES Y GARANTÍAS DE DERECHOS DIGITALES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774424925720-2tpbh5lsm</odePageId>
+      <odeBlockId>block-1774425295771-ev1a2lklj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774424925720-2tpbh5lsm</odePageId>
+          <odeBlockId>block-1774425295771-ev1a2lklj</odeBlockId>
+          <odeIdeviceId>idevice-1774425295768-wyr9ztun1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;"><iframe width="100" height="100" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;" loading="lazy" src="https://www.canva.com/design/DAHDo8e10lc/NVY0w24PkLW2edDmarJYmQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen" data-mce-fragment="1">
+  </iframe></div>
+<p><a href="https://www.canva.com/design/DAHDo8e10lc/NVY0w24PkLW2edDmarJYmQ/view?utm_content=DAHDo8e10lc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">ÁNGELO MESA 2.3. INFOGRAFÍA: LICENCIAS Y SEGURIDAD. </a> de Angelo Mesa Cantero</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774425295768-wyr9ztun1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"position: relative; width: 100%; height: 0; padding-top: 250.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;\"><iframe width=\"100\" height=\"100\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;\" loading=\"lazy\" src=\"https://www.canva.com/design/DAHDo8e10lc/NVY0w24PkLW2edDmarJYmQ/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" data-mce-fragment=\"1\">\n  </iframe></div>\n<p><a href=\"https://www.canva.com/design/DAHDo8e10lc/NVY0w24PkLW2edDmarJYmQ/view?utm_content=DAHDo8e10lc&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link\" target=\"_blank\" rel=\"noopener\">ÁNGELO MESA 2.3. INFOGRAFÍA: LICENCIAS Y SEGURIDAD. </a> de Angelo Mesa Cantero</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774425468777-ch4xe4vmx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN DEL PRODUCTO FINAL </pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN DEL PRODUCTO FINAL </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774425468777-ch4xe4vmx</odePageId>
+      <odeBlockId>block-1774425473631-gjc88b4ks</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774425468777-ch4xe4vmx</odePageId>
+          <odeBlockId>block-1774425473631-gjc88b4ks</odeBlockId>
+          <odeIdeviceId>idevice-1774425473628-zuwfbdnl4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">TÍTULO: Renacimiento y Reforma.</p>
+<p style="text-align: justify;">Como ya expliqué en la tarea 2.1., el producto final que realizaría, aunque cabiendo la posibilidad de realizarlo en soporte físico, sería un diario virtual mediante la aplicación de CANVA. El uso de Canva para la elaboración del diario virtual se debe principalmente a su facilidad y practicidad, ya que el alumnado ya conoce la herramienta porque se ha trabajado previamente en clase. Esto hace que puedan centrarse más en aprender y expresar los contenidos sobre el Renacimiento y la Reforma, en lugar de perder tiempo aprendiendo a usar una aplicación nueva. Además, Canva es una herramienta muy versátil, porque permite crear fácilmente presentaciones, páginas de diario, infografías o composiciones visuales utilizando plantillas y recursos que resultan atractivos para el alumnado.</p>
+<p style="text-align: justify;">También se ha tenido en cuenta el contexto del barrio de Palma-Palmilla, donde parte del alumnado parte de una situación educativa más compleja; por ello, utilizar una aplicación sencilla e intuitiva ayuda a que la actividad resulte más accesible y motivadora. Por último, el centro cuenta con carritos de portátiles que pueden utilizarse en el aula, lo que facilita que cada estudiante disponga de un dispositivo para trabajar y desarrollar su diario digital durante las sesiones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774425473628-zuwfbdnl4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">TÍTULO: Renacimiento y Reforma.</p>\n<p style=\"text-align: justify;\">Como ya expliqué en la tarea 2.1., el producto final que realizaría, aunque cabiendo la posibilidad de realizarlo en soporte físico, sería un diario virtual mediante la aplicación de CANVA. El uso de Canva para la elaboración del diario virtual se debe principalmente a su facilidad y practicidad, ya que el alumnado ya conoce la herramienta porque se ha trabajado previamente en clase. Esto hace que puedan centrarse más en aprender y expresar los contenidos sobre el Renacimiento y la Reforma, en lugar de perder tiempo aprendiendo a usar una aplicación nueva. Además, Canva es una herramienta muy versátil, porque permite crear fácilmente presentaciones, páginas de diario, infografías o composiciones visuales utilizando plantillas y recursos que resultan atractivos para el alumnado.</p>\n<p style=\"text-align: justify;\">También se ha tenido en cuenta el contexto del barrio de Palma-Palmilla, donde parte del alumnado parte de una situación educativa más compleja; por ello, utilizar una aplicación sencilla e intuitiva ayuda a que la actividad resulte más accesible y motivadora. Por último, el centro cuenta con carritos de portátiles que pueden utilizarse en el aula, lo que facilita que cada estudiante disponga de un dispositivo para trabajar y desarrollar su diario digital durante las sesiones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774425816339-tmylejvaq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CURACIÓN DE CONTENIDOS </pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CURACIÓN DE CONTENIDOS </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774425816339-tmylejvaq</odePageId>
+      <odeBlockId>block-1774426240520-1jiuzmwuh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774425816339-tmylejvaq</odePageId>
+          <odeBlockId>block-1774426240520-1jiuzmwuh</odeBlockId>
+          <odeIdeviceId>idevice-1774426240517-gvoo861ks</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En mi trabajo como docente, la curación de contenidos consiste en buscar, seleccionar y organizar información de manera que realmente ayude a mi alumnado a aprender con claridad y seguridad. Esto es especialmente importante en mi centro, ubicado en el barrio de Palma-Palmilla, donde muchos estudiantes enfrentan dificultades y necesitan instrucciones muy claras y paso a paso para sentirse seguros al afrontar las tareas.</p>
+<p>Por eso, me tomo el tiempo de filtrar la gran cantidad de información que hay en internet, eligiendo solo los recursos que sean útiles, fáciles de entender y motivadores para ellos. Una vez seleccionados, los organizo de forma clara y visual, para que puedan seguir cada actividad sin perderse ni sentirse abrumados.<br />Después, estos materiales se comparten mediante herramientas digitales accesibles, de manera que el alumnado pueda consultarlos siempre que lo necesite mientras desarrolla el proyecto. Y no menos importante, también me aseguro de evaluar si los recursos han sido realmente útiles, escuchando lo que dicen mis estudiantes y observando cuáles les ayudan más en su aprendizaje.</p>
+<p>A partir de todo este proceso de búsqueda, organización y valoración, he preparado dos recopilaciones de contenidos digitales pensadas especialmente para acompañarlos en el desarrollo del proyecto en el aula.</p>
+<pre><iframe width="930px" height="620px" frameborder="0" noresize="noresize" src="https://www.symbaloo.com/embed/shared/AAAABiQn5jkAA42ADLJ3fg=="></iframe><br /><br /><br /></pre>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/ljwg6yorcwh4a4ks" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774426240517-gvoo861ks","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En mi trabajo como docente, la curación de contenidos consiste en buscar, seleccionar y organizar información de manera que realmente ayude a mi alumnado a aprender con claridad y seguridad. Esto es especialmente importante en mi centro, ubicado en el barrio de Palma-Palmilla, donde muchos estudiantes enfrentan dificultades y necesitan instrucciones muy claras y paso a paso para sentirse seguros al afrontar las tareas.</p>\n<p>Por eso, me tomo el tiempo de filtrar la gran cantidad de información que hay en internet, eligiendo solo los recursos que sean útiles, fáciles de entender y motivadores para ellos. Una vez seleccionados, los organizo de forma clara y visual, para que puedan seguir cada actividad sin perderse ni sentirse abrumados.<br />Después, estos materiales se comparten mediante herramientas digitales accesibles, de manera que el alumnado pueda consultarlos siempre que lo necesite mientras desarrolla el proyecto. Y no menos importante, también me aseguro de evaluar si los recursos han sido realmente útiles, escuchando lo que dicen mis estudiantes y observando cuáles les ayudan más en su aprendizaje.</p>\n<p>A partir de todo este proceso de búsqueda, organización y valoración, he preparado dos recopilaciones de contenidos digitales pensadas especialmente para acompañarlos en el desarrollo del proyecto en el aula.</p>\n<pre><iframe width=\"930px\" height=\"620px\" frameborder=\"0\" noresize=\"noresize\" src=\"https://www.symbaloo.com/embed/shared/AAAABiQn5jkAA42ADLJ3fg==\"></iframe><br /><br /><br /></pre>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/ljwg6yorcwh4a4ks\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774428430829-7klf60hzh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LINEA DEL TIEMPO</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LINEA DEL TIEMPO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774428430829-7klf60hzh</odePageId>
+      <odeBlockId>block-1774428511692-nkfy6scim</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774428430829-7klf60hzh</odePageId>
+          <odeBlockId>block-1774428511692-nkfy6scim</odeBlockId>
+          <odeIdeviceId>idevice-1774428511688-ntqfhkbh8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>He simplificado la SdA a 6 sesiones para no hacer muy extenso el documento. Cada<br />sesión está asociada a un nombre, por ejemplo, S.1. a la planificación y motivación.</p>
+<p>Si se le da a +información aparece a "golpe de vista" una visual sobre la actividad en<br />cuestión. Esto se hace extensible para el resto de sesiones.</p>
+<div style="width: 100%;">
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="7.1. línea temporal para la organización" frameborder="0" src="https://view.genially.com/69b7d6135b561160ecebae3e" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all" data-mce-fragment="1"></iframe></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774428511688-ntqfhkbh8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>He simplificado la SdA a 6 sesiones para no hacer muy extenso el documento. Cada<br />sesión está asociada a un nombre, por ejemplo, S.1. a la planificación y motivación.</p>\n<p>Si se le da a +información aparece a \"golpe de vista\" una visual sobre la actividad en<br />cuestión. Esto se hace extensible para el resto de sesiones.</p>\n<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"1200\" height=\"675\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"7.1. línea temporal para la organización\" frameborder=\"0\" src=\"https://view.genially.com/69b7d6135b561160ecebae3e\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\" data-mce-fragment=\"1\"></iframe></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774428660759-334qkr83k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ELEGIMOS Y CREAMOS LOS INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ELEGIMOS Y CREAMOS LOS INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774428660759-334qkr83k</odePageId>
+      <odeBlockId>block-1774428674434-97678uwws</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774428660759-334qkr83k</odePageId>
+          <odeBlockId>block-1774428674434-97678uwws</odeBlockId>
+          <odeIdeviceId>idevice-1774428674430-202jg1m90</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><em><strong>“La Reforma y el Renacimiento plasmado en un diario” – 2o ESO</strong></em><br />La Situación de Aprendizaje “La Reforma y el Renacimiento plasmado en un diario” tiene como objetivo que el alumnado comprenda los cambios históricos, culturales y religiosos que marcaron el paso de la Edad Media a la Edad Moderna, especialmente a través del Humanismo, el Renacimiento y la Reforma. Como producto final, el alumnado elaborará un diario virtual o físico en el que recogerá información sobre este periodo histórico, sus principales características y algunos de sus protagonistas.</p>
+<p>Para evaluar el aprendizaje se emplearán dos instrumentos de evaluación diferentes: una rúbrica para valorar el producto final y una prueba escrita sobre los contenidos trabajados durante la unidad.<br />Teniendo en cuenta el contexto del centro, situado en el barrio de Palma-Palmilla, donde existe una gran diversidad de niveles académicos, ambos instrumentos se han diseñado de forma sencilla, clara y accesible, con el objetivo de facilitar que el alumnado pueda demostrar lo aprendido.</p>
+<p><strong>1. Rúbrica de evaluación del producto final</strong><br />El primer instrumento será una rúbrica, utilizada para evaluar el diario elaborado por el alumnado, que constituye el producto final de la Situación de Aprendizaje. Se aplicará principalmente en las últimas sesiones de la unidad, cuando el alumnado finalice su trabajo, aunque también podrá utilizarse durante el proceso para orientar la elaboración del diario.<br />Con esta rúbrica se evaluarán aspectos relacionados con los criterios de evaluación de la SdA, especialmente la búsqueda y selección de información, la comprensión de los contenidos históricos y la organización del trabajo. En concreto se valorará:<br />la información incluida sobre el Renacimiento y la Reforma, la comprensión de las ideas principales, la organización del diario, la presentación del trabajo.<br />Los datos se obtendrán registrando el nivel alcanzado por cada alumno o grupo en los distintos criterios de la rúbrica. Esto permitirá detectar posibles dificultades en la comprensión de los contenidos o en la organización de la información, así como observar el grado de implicación en el trabajo cooperativo.</p>
+<p>Más allá de la calificación, esta información servirá para identificar necesidades de refuerzo o mejora del aprendizaje, algo especialmente importante en un contextoeducativo diverso como el del centro.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 9.53.11.png" width="1226" height="782" alt="" /></p>
+<p>Rúbrica básica para evaluar el diario.</p>
+<p><strong>2. Prueba escrita</strong><br />El segundo instrumento será una prueba escrita, que se realizará al final de la Situación de Aprendizaje tras la sesión de repaso de contenidos. Su objetivo es comprobar el grado de comprensión individual del alumnado sobre los contenidos trabajados. En ella se evaluarán aspectos como:<br />las características del Renacimiento, la importancia de algunas figuras representativas, las fases principales del movimiento renacentista, los aspectos básicos de la Reforma y la reacción de la Iglesia. Los resultados permitirán obtener datos sobre el nivel de aprendizaje individual del<br />alumnado. El análisis de las respuestas ayudará a detectar conceptos que presenten mayor dificultad y contenidos que necesiten ser reforzados. Al tratarse de un centro situado en el barrio de Palma-Palmilla, la prueba se plantea de forma clara y accesible, para que el instrumento de evaluación no suponga una barrera para que el alumnado pueda demostrar lo que ha aprendido.<br />Además, la comparación entre los resultados de la prueba escrita y los obtenidos en la rúbrica permitirá observar posibles diferencias entre el rendimiento individual y el trabajo cooperativo, ofreciendo una visión más completa del proceso de aprendizaje.<br /></p>
+<p>En definitiva, el uso combinado de diferentes instrumentos de evaluación permite obtener una valoración más completa del aprendizaje del alumnado. De esta forma, la evaluación no se limita únicamente a una calificación final, sino que también sirve para comprender mejor el proceso de aprendizaje y orientar futuras intervenciones educativas.</p>
+<p><em><strong>ACTIVIDADES: </strong></em></p>
+<p><em><strong><img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 9.58.47.png" width="950" height="1370" alt="" /></strong></em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774428674430-202jg1m90","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><em><strong>“La Reforma y el Renacimiento plasmado en un diario” – 2o ESO</strong></em><br />La Situación de Aprendizaje “La Reforma y el Renacimiento plasmado en un diario” tiene como objetivo que el alumnado comprenda los cambios históricos, culturales y religiosos que marcaron el paso de la Edad Media a la Edad Moderna, especialmente a través del Humanismo, el Renacimiento y la Reforma. Como producto final, el alumnado elaborará un diario virtual o físico en el que recogerá información sobre este periodo histórico, sus principales características y algunos de sus protagonistas.</p>\n<p>Para evaluar el aprendizaje se emplearán dos instrumentos de evaluación diferentes: una rúbrica para valorar el producto final y una prueba escrita sobre los contenidos trabajados durante la unidad.<br />Teniendo en cuenta el contexto del centro, situado en el barrio de Palma-Palmilla, donde existe una gran diversidad de niveles académicos, ambos instrumentos se han diseñado de forma sencilla, clara y accesible, con el objetivo de facilitar que el alumnado pueda demostrar lo aprendido.</p>\n<p><strong>1. Rúbrica de evaluación del producto final</strong><br />El primer instrumento será una rúbrica, utilizada para evaluar el diario elaborado por el alumnado, que constituye el producto final de la Situación de Aprendizaje. Se aplicará principalmente en las últimas sesiones de la unidad, cuando el alumnado finalice su trabajo, aunque también podrá utilizarse durante el proceso para orientar la elaboración del diario.<br />Con esta rúbrica se evaluarán aspectos relacionados con los criterios de evaluación de la SdA, especialmente la búsqueda y selección de información, la comprensión de los contenidos históricos y la organización del trabajo. En concreto se valorará:<br />la información incluida sobre el Renacimiento y la Reforma, la comprensión de las ideas principales, la organización del diario, la presentación del trabajo.<br />Los datos se obtendrán registrando el nivel alcanzado por cada alumno o grupo en los distintos criterios de la rúbrica. Esto permitirá detectar posibles dificultades en la comprensión de los contenidos o en la organización de la información, así como observar el grado de implicación en el trabajo cooperativo.</p>\n<p>Más allá de la calificación, esta información servirá para identificar necesidades de refuerzo o mejora del aprendizaje, algo especialmente importante en un contextoeducativo diverso como el del centro.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 9.53.11.png\" width=\"1226\" height=\"782\" alt=\"\" /></p>\n<p>Rúbrica básica para evaluar el diario.</p>\n<p><strong>2. Prueba escrita</strong><br />El segundo instrumento será una prueba escrita, que se realizará al final de la Situación de Aprendizaje tras la sesión de repaso de contenidos. Su objetivo es comprobar el grado de comprensión individual del alumnado sobre los contenidos trabajados. En ella se evaluarán aspectos como:<br />las características del Renacimiento, la importancia de algunas figuras representativas, las fases principales del movimiento renacentista, los aspectos básicos de la Reforma y la reacción de la Iglesia. Los resultados permitirán obtener datos sobre el nivel de aprendizaje individual del<br />alumnado. El análisis de las respuestas ayudará a detectar conceptos que presenten mayor dificultad y contenidos que necesiten ser reforzados. Al tratarse de un centro situado en el barrio de Palma-Palmilla, la prueba se plantea de forma clara y accesible, para que el instrumento de evaluación no suponga una barrera para que el alumnado pueda demostrar lo que ha aprendido.<br />Además, la comparación entre los resultados de la prueba escrita y los obtenidos en la rúbrica permitirá observar posibles diferencias entre el rendimiento individual y el trabajo cooperativo, ofreciendo una visión más completa del proceso de aprendizaje.<br /></p>\n<p>En definitiva, el uso combinado de diferentes instrumentos de evaluación permite obtener una valoración más completa del aprendizaje del alumnado. De esta forma, la evaluación no se limita únicamente a una calificación final, sino que también sirve para comprender mejor el proceso de aprendizaje y orientar futuras intervenciones educativas.</p>\n<p><em><strong>ACTIVIDADES: </strong></em></p>\n<p><em><strong><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 9.58.47.png\" width=\"950\" height=\"1370\" alt=\"\" /></strong></em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774429321810-ezwlb09xi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>NODO FINAL</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NODO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774429321810-ezwlb09xi</odePageId>
+      <odeBlockId>block-1774429325630-r7k3ix2t3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774429321810-ezwlb09xi</odePageId>
+          <odeBlockId>block-1774429325630-r7k3ix2t3</odeBlockId>
+          <odeIdeviceId>idevice-1774429325628-b4wryuair</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 10.01.43.png" width="824" height="1196" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774429325628-b4wryuair","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 10.01.43.png\" width=\"824\" height=\"1196\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1774429472971-ocblz0h8t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUIA DIDÁCTICA </pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUIA DIDÁCTICA </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1774429472971-ocblz0h8t</odePageId>
+      <odeBlockId>block-1774429550485-vszsnz1ev</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1774429472971-ocblz0h8t</odePageId>
+          <odeBlockId>block-1774429550485-vszsnz1ev</odeBlockId>
+          <odeIdeviceId>idevice-1774429550482-qv6urw8rq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 10.05.10.png" width="938" height="1370" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774429550482-qv6urw8rq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-03-25 a las 10.05.10.png\" width=\"938\" height=\"1370\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
